@@ -1,0 +1,76 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+p {
+  font-family: monospace;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.item {
+  background-color: #3498db;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Base Flex Container */
+.flex-box {
+  display: flex;
+  border: 2px solid #333;
+  padding: 10px;
+  margin-bottom: 20px;
+  gap: 5px;
+}
+
+/* 1. Flex Direction */
+.row { flex-direction: row; }
+.column { flex-direction: column; }
+.row-reverse { flex-direction: row-reverse; }
+.column-reverse { flex-direction: column-reverse; }
+
+/* 2. Justify Content */
+.justify-center { justify-content: center; }
+.justify-start { justify-content: flex-start; }
+.justify-end { justify-content: flex-end; }
+.justify-between { justify-content: space-between; }
+
+/* 3. Align Items (needs extra height to see vertical movement) */
+.tall { height: 120px; }
+.align-center { align-items: center; }
+.align-start { align-items: flex-start; }
+.align-end { align-items: flex-end; }
+.align-baseline { align-items: baseline; }
+
+/* 4. Flex Wrap & Gaps (needs narrow width to force wrapping) */
+.narrow {
+  width: 250px;
+  row-gap: 10px;
+  column-gap: 20px;
+}
+.wrap-nowrap { flex-wrap: nowrap; }
+.wrap-yes { flex-wrap: wrap; }
+.wrap-reverse { flex-wrap: wrap-reverse; }
+
+/* 5. Grid Containers */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  border: 2px solid #333;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.grid-container-repeat {
+  display: grid;
+  grid-template-columns: repeat(4, 2fr);
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+  border: 2px solid #333;
+  padding: 10px;
+}
